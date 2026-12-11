@@ -821,3 +821,54 @@ footer {
   min-width: 145px;
   height: 100px;
 }
+
+/* MOBIELE WEERGAVE HOMEPAGE */
+
+@media (max-width: 600px) {
+
+  .home-hero {
+    min-height: 100svh;
+    height: auto;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 100px 20px 30px;
+    box-sizing: border-box;
+  }
+
+  .home-hero-content {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .hero-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    margin-top: 25px;
+  }
+
+  .hero-thumb {
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    overflow: hidden;
+  }
+
+  .hero-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  .home-hero .actions {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+}
