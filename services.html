@@ -128,162 +128,193 @@
           <p> - Onderdelen vervangen </p>
 
         </article>
-
-      </div>
-
-      <!-- CONTACTKNOP -->
-
-      <div class="actions">
-        <a href="contact.html" class="btn primary">
-          Neem contact op
-        </a>
+  
       </div>
 
     </div>
   </section>
 
 
-  <!-- MAAK EEN AFSPRAAK -->
+  <!-- MAAK EEN AFSPRAAK EN ANDERE VRAGEN -->
 
   <section class="content-section">
     <div class="wrap">
 
       <h2>Maak een afspraak</h2>
 
-      <div class="service-card"
-           style="width:100%; max-width:none; box-sizing:border-box;">
+      <div style="
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+        gap:24px;
+        align-items:start;
+      ">
 
-        <h3>Afspraak aanvragen</h3>
+        <!-- AFSPRAAKFORMULIER -->
 
-        <p>
-          Vul uw gegevens in zodat wij uw aanvraag kunnen verwerken.
-        </p>
+        <div class="service-card"
+             style="width:100%; max-width:none; box-sizing:border-box;">
 
-        <form id="afspraak-form"
-              action="https://formspree.io/f/xljnjgzr"
-              method="POST">
-
-          <input type="hidden" name="_subject" value="Nieuwe afspraakaanvraag - Garagebedrijf Oude Booyink">
+          <h3>Afspraak aanvragen</h3>
 
           <p>
-            <label for="naam">Naam *</label><br>
-            <input
-              type="text"
-              id="naam"
-              name="Naam"
-              placeholder="Uw naam"
-              required>
+            Vul uw gegevens in zodat wij uw aanvraag kunnen verwerken.
+          </p>
+
+          <form id="afspraak-form"
+                action="https://formspree.io/f/xljnjgzr"
+                method="POST">
+
+            <input type="hidden" name="_subject" value="Nieuwe afspraakaanvraag - Garagebedrijf Oude Booyink">
+
+            <p>
+              <label for="naam">Naam *</label><br>
+              <input
+                type="text"
+                id="naam"
+                name="Naam"
+                placeholder="Uw naam"
+                required>
+            </p>
+
+            <p>
+              <label for="email">E-mailadres *</label><br>
+              <input
+                type="email"
+                id="email"
+                name="E-mailadres"
+                placeholder="uw@email.nl"
+                required>
+            </p>
+
+            <p>
+              <label for="telefoon">Telefoonnummer *</label><br>
+              <input
+                type="tel"
+                id="telefoon"
+                name="Telefoonnummer"
+                placeholder="Uw telefoonnummer"
+                required>
+            </p>
+
+            <p>
+              <label for="kenteken">Kenteken *</label><br>
+              <input
+                type="text"
+                id="kenteken"
+                name="Kenteken"
+                placeholder="Bijvoorbeeld AB-12-CD"
+                required>
+            </p>
+
+            <p>
+              <label for="service">Waarvoor wilt u een afspraak? *</label><br>
+
+              <select id="service" name="Gewenste service" required>
+
+                <option value="" disabled selected>
+                  Kies een service...
+                </option>
+
+                <option value="Wielen/Banden wisselen zomer/winter">
+                  Wielen/Banden wisselen zomer/winter
+                </option>
+
+                <option value="Onderhoud volgens schema">
+                  Onderhoud volgens schema
+                </option>
+
+                <option value="Kleine onderhoudsbeurt">
+                  Kleine onderhoudsbeurt
+                </option>
+
+                <option value="Grote onderhoudsbeurt">
+                  Grote onderhoudsbeurt
+                </option>
+
+                <option value="APK">
+                  APK
+                </option>
+
+                <option value="Airco controle / onderhoud">
+                  Airco controle / onderhoud
+                </option>
+
+                <option value="Er brandt een waarschuwingslampje!">
+                  Er brandt een waarschuwingslampje!
+                </option>
+
+                <option value="Reparatie uitvoeren">
+                  Reparatie uitvoeren
+                </option>
+
+                <option value="Overige">
+                  Overige
+                </option>
+
+              </select>
+            </p>
+
+            <p>
+              <label for="datum">Gewenste datum *</label><br>
+              <input
+                type="date"
+                id="datum"
+                name="Gewenste datum"
+                required>
+            </p>
+
+            <p>
+              <label for="opmerkingen">Eventuele opmerkingen</label><br>
+              <textarea
+                id="opmerkingen"
+                name="Opmerkingen"
+                rows="5"
+                placeholder="Heeft u nog aanvullende informatie?"></textarea>
+            </p>
+
+            <div class="actions">
+              <button type="submit" class="btn primary">
+                Afspraak aanvragen
+              </button>
+            </div>
+
+            <div id="form-status"
+                 role="status"
+                 aria-live="polite"
+                 style="margin-top:15px;">
+            </div>
+
+          </form>
+
+        </div>
+
+
+        <!-- ANDERE VRAGEN -->
+
+        <div class="service-card"
+             style="width:100%; max-width:none; box-sizing:border-box;">
+
+          <h3>Andere vragen?</h3>
+
+          <p>
+            Heeft u een andere vraag, wilt u meer informatie
+            of wilt u een offerte aanvragen?
+            Neem gerust contact met ons op.
           </p>
 
           <p>
-            <label for="email">E-mailadres *</label><br>
-            <input
-              type="email"
-              id="email"
-              name="E-mailadres"
-              placeholder="uw@email.nl"
-              required>
-          </p>
-
-          <p>
-            <label for="telefoon">Telefoonnummer *</label><br>
-            <input
-              type="tel"
-              id="telefoon"
-              name="Telefoonnummer"
-              placeholder="Uw telefoonnummer"
-              required>
-          </p>
-
-          <p>
-            <label for="kenteken">Kenteken *</label><br>
-            <input
-              type="text"
-              id="kenteken"
-              name="Kenteken"
-              placeholder="Bijvoorbeeld AB-12-CD"
-              required>
-          </p>
-
-          <p>
-            <label for="service">Waarvoor wilt u een afspraak? *</label><br>
-
-            <select id="service" name="Gewenste service" required>
-
-              <option value="" disabled selected>
-                Kies een service...
-              </option>
-
-              <option value="Wielen/Banden wisselen zomer/winter">
-                Wielen/Banden wisselen zomer/winter
-              </option>
-
-              <option value="Onderhoud volgens schema">
-                Onderhoud volgens schema
-              </option>
-
-              <option value="Kleine onderhoudsbeurt">
-                Kleine onderhoudsbeurt
-              </option>
-
-              <option value="Grote onderhoudsbeurt">
-                Grote onderhoudsbeurt
-              </option>
-
-              <option value="APK">
-                APK
-              </option>
-
-              <option value="Airco controle / onderhoud">
-                Airco controle / onderhoud
-              </option>
-
-              <option value="Er brandt een waarschuwingslampje!">
-                Er brandt een waarschuwingslampje!
-              </option>
-
-              <option value="Reparatie uitvoeren">
-                Reparatie uitvoeren
-              </option>
-
-              <option value="Overige">
-                Overige
-              </option>
-
-            </select>
-          </p>
-
-          <p>
-            <label for="datum">Gewenste datum *</label><br>
-            <input
-              type="date"
-              id="datum"
-              name="Gewenste datum"
-              required>
-          </p>
-
-          <p>
-            <label for="opmerkingen">Eventuele opmerkingen</label><br>
-            <textarea
-              id="opmerkingen"
-              name="Opmerkingen"
-              rows="5"
-              placeholder="Heeft u nog aanvullende informatie?"></textarea>
+            U kunt ons rechtstreeks een e-mail sturen via
+            onderstaande knop.
           </p>
 
           <div class="actions">
-            <button type="submit" class="btn primary">
-              Afspraak aanvragen
-            </button>
+            <a href="mailto:info@oude-booyink.nl"
+               class="btn primary">
+              info@oude-booyink.nl
+            </a>
           </div>
 
-          <div id="form-status"
-               role="status"
-               aria-live="polite"
-               style="margin-top:15px;">
-          </div>
-
-        </form>
+        </div>
 
       </div>
 
