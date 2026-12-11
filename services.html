@@ -46,7 +46,7 @@
 
         <a href="index.html">Home <span>↗</span></a>
         <a href="aanbod.html">Aanbod <span>↗</span></a>
-       <a href="services.html">Services</a>
+        <a href="services.html">Services</a>
         <a href="over-ons.html">Over ons <span>↗</span></a>
         <a href="contact.html">Contact <span>↗</span></a>
 
@@ -102,7 +102,7 @@
           <p> - Controle vollgens APK-eisen </p>
           <p> - Veiligheid & verlichting </p>
           <p> - Banden en remmen </p>
-       
+
         </article>
 
 
@@ -111,10 +111,10 @@
 
           <h3>Onderhoud</h3>
 
-             <p> - Periodiek onderhoud </p>
-             <p> - Grote beurt & Kleine beurt </p>
-             <p> - Banden wisselen/vervangen </p>
-          
+          <p> - Periodiek onderhoud </p>
+          <p> - Grote beurt & Kleine beurt </p>
+          <p> - Banden wisselen/vervangen </p>
+
         </article>
 
 
@@ -123,9 +123,10 @@
 
           <h3>Reparatie</h3>
 
-           <p> - Problemen opsporen </p>
-           <p> - Vakkundige reparaties </p>
-           <p> - Onderdelen vervangen </p>
+          <p> - Problemen opsporen </p>
+          <p> - Vakkundige reparaties </p>
+          <p> - Onderdelen vervangen </p>
+
         </article>
 
       </div>
@@ -136,6 +137,154 @@
         <a href="contact.html" class="btn primary">
           Neem contact op
         </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- MAAK EEN AFSPRAAK -->
+
+  <section class="content-section">
+    <div class="wrap">
+
+      <p class="eyebrow">GARAGEBEDRIJF OUDE BOOYINK</p>
+
+      <h2>Maak een afspraak</h2>
+
+      <p class="section-intro">
+        Heeft uw auto onderhoud nodig, wilt u een APK-keuring laten uitvoeren
+        of heeft u een reparatieverzoek?
+        Vul hieronder uw gegevens in en vraag eenvoudig een afspraak aan.
+        Wij nemen vervolgens contact met u op.
+      </p>
+
+      <div class="service-card">
+
+        <h3>Afspraak aanvragen</h3>
+
+        <p>
+          Vul uw gegevens in zodat wij uw aanvraag kunnen verwerken.
+        </p>
+
+        <form action="https://formspree.io/f/xljnjgzr" method="POST">
+
+          <input type="hidden" name="_subject" value="Nieuwe afspraakaanvraag - Garagebedrijf Oude Booyink">
+
+          <p>
+            <label for="naam">Naam *</label><br>
+            <input
+              type="text"
+              id="naam"
+              name="Naam"
+              placeholder="Uw naam"
+              required>
+          </p>
+
+          <p>
+            <label for="email">E-mailadres *</label><br>
+            <input
+              type="email"
+              id="email"
+              name="E-mailadres"
+              placeholder="uw@email.nl"
+              required>
+          </p>
+
+          <p>
+            <label for="telefoon">Telefoonnummer *</label><br>
+            <input
+              type="tel"
+              id="telefoon"
+              name="Telefoonnummer"
+              placeholder="Uw telefoonnummer"
+              required>
+          </p>
+
+          <p>
+            <label for="kenteken">Kenteken *</label><br>
+            <input
+              type="text"
+              id="kenteken"
+              name="Kenteken"
+              placeholder="Bijvoorbeeld AB-12-CD"
+              required>
+          </p>
+
+          <p>
+            <label for="service">Waarvoor wilt u een afspraak? *</label><br>
+
+            <select id="service" name="Gewenste service" required>
+
+              <option value="" disabled selected>
+                Kies een service...
+              </option>
+
+              <option value="Wielen/Banden wisselen zomer/winter">
+                Wielen/Banden wisselen zomer/winter
+              </option>
+
+              <option value="Onderhoud volgens schema">
+                Onderhoud volgens schema
+              </option>
+
+              <option value="Kleine onderhoudsbeurt">
+                Kleine onderhoudsbeurt
+              </option>
+
+              <option value="Grote onderhoudsbeurt">
+                Grote onderhoudsbeurt
+              </option>
+
+              <option value="APK">
+                APK
+              </option>
+
+              <option value="Airco controle / onderhoud">
+                Airco controle / onderhoud
+              </option>
+
+              <option value="Er brandt een waarschuwingslampje!">
+                Er brandt een waarschuwingslampje!
+              </option>
+
+              <option value="Reparatie uitvoeren">
+                Reparatie uitvoeren
+              </option>
+
+              <option value="Overige">
+                Overige
+              </option>
+
+            </select>
+          </p>
+
+          <p>
+            <label for="datum">Gewenste datum *</label><br>
+            <input
+              type="date"
+              id="datum"
+              name="Gewenste datum"
+              required>
+          </p>
+
+          <p>
+            <label for="opmerkingen">Eventuele opmerkingen</label><br>
+            <textarea
+              id="opmerkingen"
+              name="Opmerkingen"
+              rows="5"
+              placeholder="Heeft u nog aanvullende informatie?"></textarea>
+          </p>
+
+          <div class="actions">
+            <button type="submit" class="btn primary">
+              Afspraak aanvragen
+            </button>
+          </div>
+
+        </form>
+
       </div>
 
     </div>
@@ -159,4 +308,3 @@
 
 </body>
 </html>
-
